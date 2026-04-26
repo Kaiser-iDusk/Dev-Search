@@ -1,0 +1,11 @@
+#
+## curl -X POST http://localhost:8080/api/admin/ingest/stackoverflow
+#POST http://localhost:8080/api/admin/ingest/stackoverflow
+#
+####
+
+
+# curl -X POST http://localhost:8080/api/admin/ingest/github
+POST http://localhost:8080/api/admin/ingest/github
+
+###

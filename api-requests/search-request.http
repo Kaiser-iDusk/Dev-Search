@@ -1,0 +1,10 @@
+
+# curl -X POST http://localhost:8080/api/search -H "Content-Type: application/json" -d "{\"query\": \"How to handle circular dependencies in Spring Boot?\"}"
+POST http://localhost:8080/api/search
+Content-Type: application/json
+
+{
+"query": "Spring Boot startup performance improvements"
+}
+
+###
